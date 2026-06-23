@@ -1,0 +1,14 @@
+{
+  "name": "playwright-web-archiver",
+  "version": "1.0.0",
+  "description": "A robust web scraping and archiving script using Playwright.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "author": "",
+  "license": "ISC"
+}
